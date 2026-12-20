@@ -23,20 +23,20 @@ export function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/15 bg-brand-blue/95 text-white shadow-sm shadow-brand-blue-dark/15 backdrop-blur-md">
       <Container>
         <div className="flex h-[72px] items-center justify-between gap-4">
           <Link
             href="/"
             onClick={closeMenu}
-            className="flex shrink-0 items-center focus-visible:outline-2 focus-visible:outline-brand-orange rounded-lg"
+            className="flex shrink-0 items-center rounded-lg focus-visible:outline-2 focus-visible:outline-brand-orange"
             aria-label="Bless Auto — Beranda"
           >
             <Image
-              src="/images/brand/logo-horizontal-light.png"
+              src="/images/brand/logo-horizontal-dark.png"
               alt="Bless Auto — Bengkel Spesialis Kaki-Kaki Mobil Surakarta"
-              width={1304}
-              height={370}
+              width={1322}
+              height={369}
               priority
               className="h-9 w-auto md:h-10"
             />
@@ -50,7 +50,7 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded-lg px-3.5 py-2 text-sm font-medium text-text-secondary transition-colors hover:bg-brand-blue-tint/70 hover:text-brand-blue"
+                className="rounded-lg px-3.5 py-2 text-sm font-medium text-blue-50/90 transition-colors hover:bg-white/12 hover:text-white"
               >
                 {item.label}
               </Link>
@@ -76,7 +76,7 @@ export function Navbar() {
             aria-expanded={isOpen}
             aria-controls="mobile-nav-drawer"
             aria-label={isOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border-subtle text-brand-blue transition-colors hover:bg-brand-blue-tint lg:hidden cursor-pointer"
+            className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-white/25 bg-white/5 text-white transition-colors hover:bg-white/15 lg:hidden"
           >
             {isOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -90,7 +90,7 @@ export function Navbar() {
       {isOpen && (
         <div
           id="mobile-nav-drawer"
-          className="border-t border-border-subtle bg-white lg:hidden"
+          className="border-t border-white/15 bg-brand-blue-dark lg:hidden"
         >
           <Container className="py-4">
             <nav aria-label="Navigasi Mobile" className="flex flex-col gap-1">
@@ -99,14 +99,14 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={closeMenu}
-                  className="rounded-xl px-4 py-3 text-[15px] font-medium text-text-primary transition-colors hover:bg-brand-blue-tint hover:text-brand-blue"
+                  className="rounded-xl px-4 py-3 text-[15px] font-medium text-blue-50 transition-colors hover:bg-white/10 hover:text-white"
                 >
                   {item.label}
                 </Link>
               ))}
             </nav>
 
-            <div className="mt-4 flex flex-col gap-2.5 border-t border-border-subtle pt-4">
+            <div className="mt-4 flex flex-col gap-2.5 border-t border-white/15 pt-4">
               <Link
                 href="/#booking"
                 onClick={closeMenu}
@@ -125,7 +125,7 @@ export function Navbar() {
                   rel="noopener noreferrer"
                   onClick={closeMenu}
                   className={buttonVariants({
-                    variant: "secondary",
+                    variant: "outlineLight",
                     size: "sm",
                     className: "w-full",
                   })}
@@ -139,7 +139,7 @@ export function Navbar() {
                   rel="noopener noreferrer"
                   onClick={closeMenu}
                   className={buttonVariants({
-                    variant: "outline",
+                    variant: "outlineLight",
                     size: "sm",
                     className: "w-full",
                   })}

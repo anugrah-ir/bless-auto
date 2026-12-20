@@ -4,6 +4,14 @@ import userEvent from "@testing-library/user-event";
 import { Navbar } from "./Navbar";
 
 describe("Navbar", () => {
+  it("renders a blue navbar with the white logo", () => {
+    render(<Navbar />);
+    const header = screen.getByRole("banner");
+    expect(header.className).toContain("bg-brand-blue");
+    const logo = screen.getByRole("img", { name: /bless auto/i });
+    expect(logo.getAttribute("src")).toContain("logo-horizontal-dark.png");
+  });
+
   it("renders navigation links and Booking Servis CTA", () => {
     render(<Navbar />);
     expect(screen.getAllByRole("link", { name: /beranda/i })[0]).toHaveAttribute("href", "/");
