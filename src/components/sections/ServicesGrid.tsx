@@ -19,7 +19,11 @@ export function ServicesGrid() {
 
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:mt-12 lg:grid-cols-3">
           {services.map((service, index) => (
-            <Reveal key={service.slug} delay={Math.min(index * 0.04, 0.2)}>
+            <Reveal
+              key={service.slug}
+              delay={Math.min(index * 0.04, 0.2)}
+              className="h-full"
+            >
               <ServiceCard service={service} />
             </Reveal>
           ))}

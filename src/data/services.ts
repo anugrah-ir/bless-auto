@@ -27,6 +27,8 @@ export interface ServiceItem {
     | "shield-alert"
     | "search-check";
   summary: string;
+  image: string;
+  imageAlt: string;
   symptoms: string[];
   workSteps: string[];
   benefits: string[];
@@ -54,6 +56,9 @@ export const services: ServiceItem[] = [
     iconName: "compass",
     summary:
       "Perbaikan, rekondisi, hingga penggantian komponen rack steer manual, hidrolik, maupun Electric Power Steering (EPS) agar kemudi kembali presisi dan nyaman dikendalikan.",
+    image: "/images/services/racksteer.jpg",
+    imageAlt:
+      "Teknisi mengencangkan sambungan racksteer dan tie rod di bagian kolong mobil menggunakan kunci torsi presisi",
     symptoms: [
       "Bunyi klotok atau ketukan halus di bawah kemudi saat melewati jalan berbatu",
       "Setir terasa berat, tersendat, atau muncul speling saat diputar",
@@ -86,6 +91,9 @@ export const services: ServiceItem[] = [
     iconName: "cpu",
     summary:
       "Pengecekan dan penggantian dudukan mesin (engine mounting & transmission mounting) untuk meredam getaran mesin agar kabin kembali senyap dan perpindahan tenaga halus.",
+    image: "/images/services/engine-mounting.jpg",
+    imageAlt:
+      "Teknisi memeriksa dan mengencangkan baut engine mounting aluminium di ruang mesin mobil",
     symptoms: [
       "Getaran mesin terasa kuat di setir, dashboard, dan lantai kabin saat idle",
       "Bunyi jedug saat menyalakan mesin atau memindahkan tuas transmisi ke D/R",
@@ -118,6 +126,9 @@ export const services: ServiceItem[] = [
     iconName: "wrench",
     summary:
       "Perawatan dan perbaikan menyeluruh sektor bawah mobil meliputi control arm, bushing, ball joint, tie rod, hingga subframe untuk mengembalikan kenyamanan dan keamanan berkendara.",
+    image: "/images/services/kaki-kaki.jpg",
+    imageAlt:
+      "Rangkaian lengkap kaki-kaki depan mobil meliputi control arm, shock absorber, tie rod, stabilizer, dan rem cakram",
     symptoms: [
       "Bunyi gluduk-gluduk dari kolong depan atau belakang di jalan bergelombang",
       "Mobil terasa kurang stabil dan mudah berubah arah saat terkena angin samping",
@@ -150,6 +161,9 @@ export const services: ServiceItem[] = [
     iconName: "activity",
     summary:
       "Pemeriksaan daya redam, penggantian, serta pengecekan support dan stopper shockbreaker depan maupun belakang agar mobil tetap mantap saat melewati polisi tidur dan jalan rusak.",
+    image: "/images/services/shock-absorber.jpg",
+    imageAlt:
+      "Teknisi mengencangkan baut dudukan shock absorber coilover pada suspensi depan mobil",
     symptoms: [
       "Bodi mobil memantul berulang kali setelah melewati polisi tidur",
       "Terlihat rembesan oli basah pada tabung shock absorber",
@@ -182,6 +196,9 @@ export const services: ServiceItem[] = [
     iconName: "git-branch",
     summary:
       "Penanganan sendi penopang roda dan sambungan kemudi (ball joint, tie rod end, dan long tie rod) agar sudut roda presisi dan respons setir tetap tajam tanpa bunyi.",
+    image: "/images/services/ball-joint-tie-rod.jpg",
+    imageAlt:
+      "Teknisi menyetel mur pengunci ball joint dan tie rod end pada steering knuckle roda depan mobil",
     symptoms: [
       "Roda terasa memiliki celah goyang saat mobil diangkat dan dicek manual",
       "Bunyi nyaring atau ketukan ketika setir dibelokkan penuh",
@@ -214,6 +231,9 @@ export const services: ServiceItem[] = [
     iconName: "sliders",
     summary:
       "Perbaikan dan penggantian link stabilizer, karet stabilizer, serta bushing lower arm untuk meredam kemiringan bodi (body roll) saat menikung dan menghilangkan bunyi klotok-klotok.",
+    image: "/images/services/stabilizer-bushing.jpg",
+    imageAlt:
+      "Komponen link stabilizer baru, karet bushing arm, dan bracket stabilizer di meja kerja bengkel",
     symptoms: [
       "Mobil terasa miring atau limbung berlebihan saat melewati tikungan",
       "Muncul bunyi klotok-klotok atau decit karet di jalanan keriting",
@@ -246,6 +266,9 @@ export const services: ServiceItem[] = [
     iconName: "disc",
     summary:
       "Diagnosa dan penggantian bearing roda depan maupun belakang (termasuk tipe hub assembly & sensor ABS) untuk menghilangkan suara dengung dan memastikan putaran roda lancar.",
+    image: "/images/services/bearing-roda.jpg",
+    imageAlt:
+      "Unit bearing roda hub assembly presisi di meja kerja stainless steel bersama jangka sorong digital",
     symptoms: [
       "Suara dengung atau gemuruh dari roda yang makin keras saat kecepatan naik",
       "Roda terasa oblak ketika digoyangkan secara vertikal saat didongkrak",
@@ -278,6 +301,9 @@ export const services: ServiceItem[] = [
     iconName: "shield-alert",
     summary:
       "Perawatan kampas rem, pelumasan pin kaliper, hingga perataan permukaan piringan (bubut disc brake) agar pengereman kembali pakem, senyap, dan bebas getar di setir.",
+    image: "/images/services/sistem-rem-disc-brake.jpg",
+    imageAlt:
+      "Teknisi mengukur ketebalan piringan disc brake mobil yang baru dibubut menggunakan mikrometer presisi",
     symptoms: [
       "Setir dan pedal rem bergetar saat melakukan pengereman di kecepatan sedang–tinggi",
       "Muncul suara decit nyaring atau gesekan logam ketika pedal rem diinjak",
@@ -310,6 +336,9 @@ export const services: ServiceItem[] = [
     iconName: "search-check",
     summary:
       "Pengecekan lengkap seluruh titik kaki-kaki, kemudi, suspensi, dan pengereman bersama mekanik untuk membantu Anda mengambil keputusan perawatan secara tepat dan transparan.",
+    image: "/images/services/inspeksi-kaki-kaki.jpg",
+    imageAlt:
+      "Teknisi melakukan inspeksi menyeluruh kolong dan kaki-kaki mobil di bawah lift hidrolik dengan lampu kerja LED",
     symptoms: [
       "Mulai muncul bunyi samar yang belum diketahui sumber pastinya",
       "Persiapan perjalanan jauh mudik atau liburan bersama keluarga",

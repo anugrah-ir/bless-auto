@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -104,62 +105,74 @@ export default async function ServiceDetailPage({
             </div>
 
             <div className="lg:col-span-4">
-              <div className="rounded-2xl border border-border-subtle bg-white p-6 shadow-sm">
-                <div className="flex items-start gap-3">
-                  <Clock
-                    className="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"
-                    aria-hidden="true"
+              <div className="overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
+                  <Image
+                    src={service.image}
+                    alt={service.imageAlt}
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover"
                   />
-                  <div>
-                    <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
-                      Estimasi Durasi
-                    </p>
-                    <p className="mt-0.5 text-sm font-semibold text-brand-blue sm:text-[15px]">
-                      {service.estimatedDuration}
-                    </p>
-                  </div>
                 </div>
-
-                <div className="mt-4 flex items-start gap-3 border-t border-border-subtle pt-4">
-                  <ShieldCheck
-                    className="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
-                      Jaminan Kualitas
-                    </p>
-                    <p className="mt-0.5 text-sm text-text-secondary">
-                      Estimasi transparan sebelum tindakan & dilengkapi garansi
-                      pengerjaan.
-                    </p>
+                <div className="p-6">
+                  <div className="flex items-start gap-3">
+                    <Clock
+                      className="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
+                        Estimasi Durasi
+                      </p>
+                      <p className="mt-0.5 text-sm font-semibold text-brand-blue sm:text-[15px]">
+                        {service.estimatedDuration}
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="mt-6 flex flex-col gap-2.5">
-                  <a
-                    href={buildServiceWhatsAppUrl(service.name)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={buttonVariants({
-                      variant: "primary",
-                      size: "md",
-                      className: "w-full",
-                    })}
-                  >
-                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                    Booking Layanan Ini via WA
-                  </a>
-                  <Link
-                    href="/#booking"
-                    className={buttonVariants({
-                      variant: "outline",
-                      size: "sm",
-                      className: "w-full",
-                    })}
-                  >
-                    Atau Isi Form Reservasi
-                  </Link>
+                  <div className="mt-4 flex items-start gap-3 border-t border-border-subtle pt-4">
+                    <ShieldCheck
+                      className="mt-0.5 h-5 w-5 shrink-0 text-brand-orange"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
+                        Jaminan Kualitas
+                      </p>
+                      <p className="mt-0.5 text-sm text-text-secondary">
+                        Estimasi transparan sebelum tindakan & dilengkapi garansi
+                        pengerjaan.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="mt-6 flex flex-col gap-2.5">
+                    <a
+                      href={buildServiceWhatsAppUrl(service.name)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={buttonVariants({
+                        variant: "primary",
+                        size: "md",
+                        className: "w-full",
+                      })}
+                    >
+                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      Booking Layanan Ini via WA
+                    </a>
+                    <Link
+                      href="/#booking"
+                      className={buttonVariants({
+                        variant: "outline",
+                        size: "sm",
+                        className: "w-full",
+                      })}
+                    >
+                      Atau Isi Form Reservasi
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>

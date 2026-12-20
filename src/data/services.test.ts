@@ -1,4 +1,6 @@
 import { describe, it, expect } from "vitest";
+import fs from "node:fs";
+import path from "node:path";
 import {
   services,
   serviceCategories,
@@ -57,6 +59,10 @@ describe("services data", () => {
       expect(service.estimatedDuration.length).toBeGreaterThan(3);
       expect(service.seoTitle).toContain("Surakarta");
       expect(service.seoDescription.length).toBeGreaterThan(40);
+      expect(service.image).toMatch(/^\/images\/services\/.+\.jpg$/);
+      expect(service.imageAlt.length).toBeGreaterThan(15);
+      const assetPath = path.join(process.cwd(), "public", service.image);
+      expect(fs.existsSync(assetPath)).toBe(true);
     }
   });
 
