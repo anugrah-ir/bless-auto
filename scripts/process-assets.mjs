@@ -139,8 +139,6 @@ async function processDarkHorizontalLogo(inputPath, outputPath, padding = 16) {
 
   for (let i = 0; i < width * height; i++) {
     const r = data[i * channels];
-    const g = data[i * channels + 1];
-    const b = data[i * channels + 2];
 
     // Background navy & faint lighter-blue watermark both have low R (< 50),
     // whereas the pure white wordmark/icon rises sharply in R and G.
