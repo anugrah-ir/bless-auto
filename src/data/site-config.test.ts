@@ -16,10 +16,12 @@ describe("siteConfig", () => {
   });
 
   it("exposes valid contact, operating hours, and Google Maps URLs", () => {
-    expect(siteConfig.contact.whatsappNumber).toMatch(/^\d{10,15}$/);
-    expect(siteConfig.contact.phoneDisplay.length).toBeGreaterThan(5);
+    expect(siteConfig.contact.whatsappNumber).toBe("6285878235499");
+    expect(siteConfig.contact.phoneDisplay).toBe("+62 858-7823-5499");
     expect(siteConfig.hours.length).toBeGreaterThanOrEqual(1);
-    expect(siteConfig.maps.directUrl).toContain("http");
+    expect(siteConfig.maps.directUrl).toBe(
+      "https://maps.app.goo.gl/SDvREfddvdHbhUWy5"
+    );
     expect(siteConfig.maps.embedUrl).toContain("output=embed");
     expect(siteConfig.maps.embedUrl).toContain("Surakarta");
   });

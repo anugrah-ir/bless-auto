@@ -15,10 +15,10 @@ export const siteConfig = {
     postalCode: "57127",
     country: "ID",
   },
-  // TODO_OWNER: Perbarui nomor WhatsApp, telepon tampil, email, dan media sosial resmi sebelum launch
+  // TODO_OWNER: Perbarui email dan media sosial resmi sebelum launch
   contact: {
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890",
-    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "0812-3456-7890",
+    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6285878235499",
+    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+62 858-7823-5499",
     email: "halo@blessauto.id",
     instagramUrl:
       process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
@@ -29,14 +29,13 @@ export const siteConfig = {
     { days: "Senin – Sabtu", time: "08.00 – 17.00 WIB" },
     { days: "Minggu & Hari Libur", time: "Tutup / Dengan Perjanjian" },
   ],
-  // TODO_OWNER: Ganti dengan tautan Place ID & embed URL resmi Google Business Profile Bless Auto
   maps: {
     directUrl:
       process.env.NEXT_PUBLIC_GOOGLE_MAPS_URL ||
-      "https://www.google.com/maps/search/?api=1&query=Jl.+Mr.+Sartono,+Mojosongo,+Kec.+Jebres,+Kota+Surakarta,+Jawa+Tengah+57127",
+      "https://maps.app.goo.gl/SDvREfddvdHbhUWy5",
     embedUrl:
       process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL ||
-      "https://www.google.com/maps?q=Jl.+Mr.+Sartono,+Mojosongo,+Kec.+Jebres,+Kota+Surakarta,+Jawa+Tengah+57127&output=embed",
+      "https://www.google.com/maps?q=-7.5514773,110.8382743+(Bless+Auto+Surakarta)&z=17&output=embed",
   },
   serviceAreas: [
     "Surakarta",
