@@ -16,8 +16,8 @@ describe("siteConfig", () => {
   });
 
   it("exposes valid contact, operating hours, and Google Maps URLs", () => {
-    expect(siteConfig.contact.whatsappNumber).toBe("6285878235499");
-    expect(siteConfig.contact.phoneDisplay).toBe("+62 858-7823-5499");
+    expect(siteConfig.contact.whatsappNumber).toBe("6285111241168");
+    expect(siteConfig.contact.phoneDisplay).toBe("+62 851-1124-1168");
     expect(siteConfig.hours.length).toBeGreaterThanOrEqual(1);
     expect(siteConfig.maps.directUrl).toBe(
       "https://maps.app.goo.gl/SDvREfddvdHbhUWy5"

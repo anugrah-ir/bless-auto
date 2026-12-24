@@ -17,8 +17,8 @@ export const siteConfig = {
   },
   // TODO_OWNER: Perbarui email dan media sosial resmi sebelum launch
   contact: {
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6285878235499",
-    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+62 858-7823-5499",
+    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6285111241168",
+    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+62 851-1124-1168",
     email: "halo@blessauto.id",
     instagramUrl:
       process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
