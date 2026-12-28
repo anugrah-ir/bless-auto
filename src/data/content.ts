@@ -16,6 +16,7 @@ export interface GalleryItem {
   caption: string;
   image: string;
   alt: string;
+  serviceSlug: string;
 }
 
 export const valuePillars: ValuePillar[] = [
@@ -91,6 +92,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Inspeksi presisi unit kemudi, bushing, dan kalibrasi torsi.",
     image: "/images/gallery/racksteer-service.jpg",
     alt: "Unit racksteer EPS di meja kerja bengkel modern dengan kunci torsi presisi",
+    serviceSlug: "racksteer",
   },
   {
     id: "gal-shock",
@@ -98,6 +100,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Pemasangan presisi peredam kejut untuk bantingan lebih stabil.",
     image: "/images/gallery/shock-absorber-service.jpg",
     alt: "Teknisi mengencangkan baut dudukan shock absorber coilover baru pada roda depan mobil",
+    serviceSlug: "shock-absorber",
   },
   {
     id: "gal-balljoint",
@@ -105,6 +108,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Penggantian sendi kemudi dan link stabilizer berkualitas.",
     image: "/images/gallery/ball-joint-tie-rod.jpg",
     alt: "Komponen baru ball joint, tie rod end, dan link stabilizer siap dipasang",
+    serviceSlug: "ball-joint-tie-rod",
   },
   {
     id: "gal-undercarriage",
@@ -112,5 +116,6 @@ export const galleryItems: GalleryItem[] = [
     caption: "Pemeriksaan menyeluruh suspensi di atas lift hidrolik.",
     image: "/images/gallery/undercarriage-inspection.jpg",
     alt: "Teknisi memeriksa kaki-kaki bawah mobil dan engine mounting menggunakan lampu inspeksi di bawah lift",
+    serviceSlug: "inspeksi-kaki-kaki",
   },
 ];

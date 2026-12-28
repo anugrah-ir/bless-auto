@@ -18,7 +18,7 @@ export function TestimonialsSection() {
 
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 lg:mt-12">
           {testimonials.map((review, index) => (
-            <Reveal key={review.id} delay={index * 0.06}>
+            <Reveal key={review.id} delay={index * 0.06} className="h-full">
               <article className="flex h-full flex-col rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-6 shadow-xs">
                 <div className="flex items-center justify-between gap-2">
                   <div

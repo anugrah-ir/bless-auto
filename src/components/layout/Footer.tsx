@@ -109,20 +109,20 @@ export function Footer() {
               aria-hidden="true"
             />
             <ul className="mt-4 space-y-3.5 text-sm text-blue-100">
-              <li className="flex items-start gap-2.5">
-                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
-                  <MapPin
-                    className="h-4 w-4 shrink-0"
-                    aria-hidden="true"
-                  />
-                </span>
+              <li>
                 <a
                   href={siteConfig.maps.directUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="leading-relaxed transition-colors hover:text-white"
+                  className="group flex items-start gap-2.5 leading-relaxed transition-colors hover:text-white"
                 >
-                  {siteConfig.address.full}
+                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
+                    <MapPin
+                      className="h-4 w-4 shrink-0"
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span>{siteConfig.address.full}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
@@ -143,36 +143,36 @@ export function Footer() {
                   ))}
                 </div>
               </li>
-              <li className="flex items-center gap-2.5">
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
-                  <Phone
-                    className="h-4 w-4 shrink-0"
-                    aria-hidden="true"
-                  />
-                </span>
+              <li>
                 <a
                   href={buildGeneralWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium transition-colors hover:text-white"
+                  className="group flex items-center gap-2.5 font-medium transition-colors hover:text-white"
                 >
-                  {siteConfig.contact.phoneDisplay} (WhatsApp)
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
+                    <Phone
+                      className="h-4 w-4 shrink-0"
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span>{siteConfig.contact.phoneDisplay} (WhatsApp)</span>
                 </a>
               </li>
-              <li className="flex items-center gap-2.5">
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
-                  <Instagram
-                    className="h-4 w-4 shrink-0"
-                    aria-hidden="true"
-                  />
-                </span>
+              <li>
                 <a
                   href={siteConfig.contact.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="transition-colors hover:text-white"
+                  className="group flex items-center gap-2.5 transition-colors hover:text-white"
                 >
-                  @blessauto.solo
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
+                    <Instagram
+                      className="h-4 w-4 shrink-0"
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span>@blessauto.solo</span>
                 </a>
               </li>
             </ul>

@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -21,7 +23,7 @@ export function BrandsAndGallery() {
             {supportedBrands.map((brand) => (
               <span
                 key={brand}
-                className="rounded-full border border-border-subtle bg-surface-muted px-4 py-2 font-display text-xs font-semibold text-brand-blue transition-colors hover:border-brand-orange hover:bg-brand-orange-tint/60 hover:text-brand-orange-text sm:text-sm"
+                className="rounded-full border border-border-subtle bg-surface-muted px-4 py-2 font-display text-xs font-semibold text-brand-blue sm:text-sm"
               >
                 {brand}
               </span>
@@ -42,29 +44,41 @@ export function BrandsAndGallery() {
 
           <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {galleryItems.map((item, index) => (
-              <Reveal key={item.id} delay={index * 0.05}>
-                <figure className="group overflow-hidden rounded-2xl border border-border-subtle border-b-[3px] border-b-brand-orange/80 bg-white transition-all duration-200 hover:-translate-y-1 hover:border-b-brand-orange hover:shadow-lg hover:shadow-brand-blue/5">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
-                    <Image
-                      src={item.image}
-                      alt={item.alt}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className="object-cover transition-transform duration-300 group-hover:scale-105"
-                    />
-                  </div>
-                  <figcaption className="p-4">
-                    <span
-                      className="mb-2 block h-1 w-8 rounded-full bg-brand-orange"
-                      aria-hidden="true"
-                    />
-                    <h3 className="font-display text-sm font-bold text-brand-blue sm:text-[15px]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-text-secondary sm:text-[13px]">
-                      {item.caption}
-                    </p>
-                  </figcaption>
+              <Reveal key={item.id} delay={index * 0.05} className="h-full">
+                <figure className="h-full">
+                  <Link
+                    href={`/layanan/${item.serviceSlug}`}
+                    className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle border-b-[3px] border-b-brand-orange/80 bg-white transition-all duration-200 hover:-translate-y-1 hover:border-b-brand-orange hover:shadow-lg hover:shadow-brand-blue/5 focus-visible:-translate-y-1 focus-visible:border-b-brand-orange focus-visible:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-orange"
+                  >
+                    <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
+                      <Image
+                        src={item.image}
+                        alt={item.alt}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <figcaption className="flex flex-1 flex-col p-4">
+                      <span
+                        className="mb-2 block h-1 w-8 rounded-full bg-brand-orange"
+                        aria-hidden="true"
+                      />
+                      <h3 className="font-display text-sm font-bold text-brand-blue sm:text-[15px]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-text-secondary sm:text-[13px]">
+                        {item.caption}
+                      </p>
+                      <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-xs font-semibold text-brand-blue transition-colors group-hover:text-brand-orange-text">
+                        Lihat Layanan
+                        <ArrowRight
+                          className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                    </figcaption>
+                  </Link>
                 </figure>
               </Reveal>
             ))}

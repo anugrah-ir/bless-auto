@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, MapPin, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Clock, MapPin, MessageCircle } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { BookingAndLocation } from "@/components/sections/BookingAndLocation";
@@ -39,37 +39,57 @@ export default function KontakPage() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
-            <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white">
-                <MapPin className="h-5 w-5" aria-hidden="true" />
-              </span>
+            <a
+              href={siteConfig.maps.directUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-orange/60 hover:shadow-md focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-orange"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white">
+                  <MapPin className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <ArrowUpRight
+                  className="h-4 w-4 text-text-muted transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand-orange-text"
+                  aria-hidden="true"
+                />
+              </div>
               <h2 className="mt-3.5 font-display text-sm font-bold uppercase tracking-wider text-text-muted">
                 Alamat Lengkap
               </h2>
-              <p className="mt-1 text-sm leading-relaxed font-medium text-text-primary">
+              <p className="mt-1 text-sm leading-relaxed font-medium text-text-primary transition-colors group-hover:text-brand-blue">
                 {siteConfig.address.full}
               </p>
-            </div>
-
-            <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
-                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+              <span className="mt-auto pt-2.5 text-xs font-semibold text-brand-blue transition-colors group-hover:text-brand-orange-text">
+                Buka di Google Maps
               </span>
+            </a>
+
+            <a
+              href={buildGeneralWhatsAppUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-orange/60 hover:shadow-md focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-orange"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
+                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <ArrowUpRight
+                  className="h-4 w-4 text-text-muted transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand-orange-text"
+                  aria-hidden="true"
+                />
+              </div>
               <h2 className="mt-3.5 font-display text-sm font-bold uppercase tracking-wider text-text-muted">
                 WhatsApp & Telepon
               </h2>
-              <a
-                href={buildGeneralWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 inline-block text-base font-bold text-brand-blue hover:text-brand-orange-text"
-              >
+              <p className="mt-1 text-base font-bold text-brand-blue transition-colors group-hover:text-brand-orange-text">
                 {siteConfig.contact.phoneDisplay}
-              </a>
-              <p className="text-xs text-text-muted">
+              </p>
+              <p className="mt-auto pt-1 text-xs text-text-muted">
                 Respons cepat selama jam operasional
               </p>
-            </div>
+            </a>
 
             <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">

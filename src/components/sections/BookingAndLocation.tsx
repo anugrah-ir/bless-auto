@@ -338,7 +338,12 @@ export function BookingAndLocation() {
 
               <div className="flex flex-1 flex-col justify-between rounded-2xl border border-border-subtle border-t-4 border-t-brand-blue bg-white p-6 shadow-sm">
                 <div className="space-y-4">
-                  <div className="flex items-start gap-3">
+                  <a
+                    href={siteConfig.maps.directUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-start gap-3 rounded-xl p-1 -m-1 transition-colors hover:bg-brand-orange-tint/40"
+                  >
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange text-white">
                       <MapPin className="h-5 w-5" aria-hidden="true" />
                     </span>
@@ -346,11 +351,11 @@ export function BookingAndLocation() {
                       <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
                         Alamat Bengkel
                       </p>
-                      <p className="mt-0.5 text-sm font-medium leading-relaxed text-text-primary sm:text-[15px]">
+                      <p className="mt-0.5 text-sm font-medium leading-relaxed text-text-primary transition-colors group-hover:text-brand-orange-text sm:text-[15px]">
                         {siteConfig.address.full}
                       </p>
                     </div>
-                  </div>
+                  </a>
 
                   <div className="flex items-start gap-3">
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
@@ -371,19 +376,24 @@ export function BookingAndLocation() {
                     </div>
                   </div>
 
-                  <div className="flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
+                  <a
+                    href={buildGeneralWhatsAppUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-start gap-3 rounded-xl p-1 -m-1 transition-colors hover:bg-brand-orange-tint/40"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
                       <Phone className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>
                       <p className="font-display text-xs font-bold uppercase tracking-wider text-text-muted">
                         Telepon & WhatsApp
                       </p>
-                      <p className="mt-0.5 text-sm font-semibold text-brand-blue sm:text-[15px]">
+                      <p className="mt-0.5 text-sm font-semibold text-brand-blue transition-colors group-hover:text-brand-orange-text sm:text-[15px]">
                         {siteConfig.contact.phoneDisplay}
                       </p>
                     </div>
-                  </div>
+                  </a>
                 </div>
 
                 <div className="mt-6 grid grid-cols-1 gap-3 border-t border-border-subtle pt-5 sm:grid-cols-2">
