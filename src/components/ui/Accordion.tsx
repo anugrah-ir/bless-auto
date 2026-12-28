@@ -32,14 +32,20 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
         const panelId = `accordion-panel-${item.id}`;
 
         return (
-          <div key={item.id}>
+          <div
+            key={item.id}
+            className={cn(
+              "transition-colors",
+              isOpen && "border-l-4 border-l-brand-orange bg-brand-orange-tint/25"
+            )}
+          >
             <button
               id={triggerId}
               type="button"
               aria-expanded={isOpen}
               aria-controls={panelId}
               onClick={() => toggleItem(item.id)}
-              className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left transition-colors hover:bg-surface-muted sm:px-6"
+              className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left transition-colors hover:bg-brand-orange-tint/35 sm:px-6"
             >
               <span className="font-display text-base font-semibold leading-snug text-brand-blue sm:text-[17px]">
                 {item.question}

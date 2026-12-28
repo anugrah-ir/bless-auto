@@ -70,8 +70,13 @@ export default async function ServiceDetailPage({
   return (
     <>
       {/* Service Hero */}
-      <section className="border-b border-border-subtle bg-brand-blue-tint/45 py-12 sm:py-16">
-        <Container>
+      <section className="relative overflow-hidden border-b-2 border-brand-orange/40 bg-brand-blue-tint/45 py-12 sm:py-16">
+        <div
+          className="pointer-events-none absolute top-0 right-0 hidden h-28 w-28 bg-brand-orange/90 sm:block"
+          style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+          aria-hidden="true"
+        />
+        <Container className="relative">
           <Breadcrumb
             items={[
               { label: "Beranda", href: "/" },
@@ -86,7 +91,7 @@ export default async function ServiceDetailPage({
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-orange text-white shadow-sm">
                   <ServiceIcon name={service.iconName} className="h-6 w-6" />
                 </span>
-                <Badge tone={service.isCoreBannerService ? "blue" : "neutral"}>
+                <Badge tone={service.isCoreBannerService ? "solidOrange" : "blue"}>
                   {service.isCoreBannerService
                     ? "Layanan Utama"
                     : "Layanan Pendukung"}
@@ -105,7 +110,7 @@ export default async function ServiceDetailPage({
             </div>
 
             <div className="lg:col-span-4">
-              <div className="overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
+              <div className="overflow-hidden rounded-2xl border border-border-subtle border-t-4 border-t-brand-orange bg-white shadow-sm">
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
                   <Image
                     src={service.image}
@@ -184,9 +189,9 @@ export default async function ServiceDetailPage({
       <section className="bg-surface-white py-14 sm:py-20">
         <Container>
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-            <div className="rounded-2xl border border-border-subtle bg-surface-muted/70 p-6 sm:p-8">
+            <div className="rounded-2xl border border-brand-orange/25 bg-brand-orange-tint/55 p-6 sm:p-8">
               <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white">
                   <AlertTriangle className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-xl font-bold text-brand-blue sm:text-2xl">
@@ -234,11 +239,16 @@ export default async function ServiceDetailPage({
           </div>
 
           {/* Benefits */}
-          <div className="mt-10 rounded-2xl bg-brand-blue p-6 text-white sm:p-8 lg:p-10">
-            <h2 className="font-display text-xl font-bold sm:text-2xl">
+          <div className="relative mt-10 overflow-hidden rounded-2xl border-l-4 border-l-brand-orange bg-brand-blue p-6 text-white sm:p-8 lg:p-10">
+            <div
+              className="pointer-events-none absolute top-0 right-0 h-20 w-20 bg-brand-orange/90"
+              style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+              aria-hidden="true"
+            />
+            <h2 className="relative font-display text-xl font-bold sm:text-2xl">
               Manfaat Setelah Servis di Bless Auto
             </h2>
-            <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="relative mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
               {service.benefits.map((benefit) => (
                 <div
                   key={benefit}

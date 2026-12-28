@@ -1,11 +1,12 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-type BadgeTone = "blue" | "orange" | "neutral" | "dark";
+type BadgeTone = "blue" | "orange" | "solidOrange" | "neutral" | "dark";
 
 const toneClasses: Record<BadgeTone, string> = {
   blue: "bg-brand-blue-tint text-brand-blue",
-  orange: "bg-brand-orange-tint text-brand-orange-text",
+  orange: "bg-brand-orange-tint text-brand-orange-text border border-brand-orange/25",
+  solidOrange: "bg-brand-orange text-white shadow-xs",
   neutral: "bg-surface-subtle text-text-secondary",
   dark: "bg-white/15 text-white border border-white/20",
 };

@@ -37,8 +37,8 @@ export function ServiceCatalog() {
               className={cn(
                 "cursor-pointer rounded-full border px-4 py-2 font-display text-sm font-semibold transition-all duration-200",
                 isActive
-                  ? "border-brand-blue bg-brand-blue text-white shadow-sm"
-                  : "border-border-subtle bg-white text-text-secondary hover:border-brand-orange hover:text-brand-orange-text"
+                  ? "border-brand-orange bg-brand-orange text-white shadow-sm shadow-brand-orange/25"
+                  : "border-border-subtle bg-white text-text-secondary hover:border-brand-orange hover:bg-brand-orange-tint/50 hover:text-brand-orange-text"
               )}
             >
               {category.label}

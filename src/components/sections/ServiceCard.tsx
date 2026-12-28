@@ -11,7 +11,7 @@ interface ServiceCardProps {
 
 export function ServiceCard({ service }: ServiceCardProps) {
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle border-b-2 bg-white transition-all duration-200 hover:-translate-y-1 hover:border-border-subtle hover:border-b-brand-orange hover:shadow-lg hover:shadow-brand-blue/5">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle border-b-[3px] border-b-brand-orange bg-white transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand-orange/10">
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
         <Image
           src={service.image}
@@ -27,21 +27,21 @@ export function ServiceCard({ service }: ServiceCardProps) {
         <div className="absolute top-3 right-3">
           {service.isCoreBannerService ? (
             <Badge
-              tone="blue"
-              className="border border-white/25 bg-brand-blue/90 text-[11px] text-white backdrop-blur-sm"
+              tone="solidOrange"
+              className="border border-white/25 text-[11px] shadow-sm"
             >
               Layanan Utama
             </Badge>
           ) : (
             <Badge
-              tone="neutral"
-              className="border border-white/60 bg-white/92 text-[11px] text-text-primary backdrop-blur-sm"
+              tone="blue"
+              className="border border-white/25 bg-brand-blue/90 text-[11px] text-white backdrop-blur-sm"
             >
               Pendukung
             </Badge>
           )}
         </div>
-        <div className="absolute bottom-3 left-3 flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white shadow-md">
+        <div className="absolute bottom-3 left-3 flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white shadow-md ring-2 ring-white/80">
           <ServiceIcon name={service.iconName} className="h-5 w-5" />
         </div>
       </div>
@@ -60,13 +60,15 @@ export function ServiceCard({ service }: ServiceCardProps) {
         <div className="mt-auto pt-5">
           <Link
             href={`/layanan/${service.slug}`}
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue transition-colors group-hover:text-brand-orange-text"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-brand-blue transition-colors group-hover:text-brand-orange-text"
           >
             Detail Layanan
-            <ArrowRight
-              className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
-              aria-hidden="true"
-            />
+            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-brand-orange-tint text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-white">
+              <ArrowRight
+                className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </span>
           </Link>
         </div>
       </div>

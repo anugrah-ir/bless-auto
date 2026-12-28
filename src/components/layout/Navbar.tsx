@@ -23,7 +23,7 @@ export function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/15 bg-brand-blue/95 text-white shadow-sm shadow-brand-blue-dark/15 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b-[3px] border-brand-orange bg-brand-blue/95 text-white shadow-sm shadow-brand-blue-dark/15 backdrop-blur-md">
       <Container>
         <div className="flex h-[72px] items-center justify-between gap-4">
           <Link
@@ -50,7 +50,7 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded-lg px-3.5 py-2 text-sm font-medium text-blue-50/90 transition-colors hover:bg-white/12 hover:text-white"
+                className="rounded-lg px-3.5 py-2 text-sm font-medium text-blue-50/90 transition-colors hover:bg-white/10 hover:text-brand-orange"
               >
                 {item.label}
               </Link>
@@ -90,7 +90,7 @@ export function Navbar() {
       {isOpen && (
         <div
           id="mobile-nav-drawer"
-          className="border-t border-white/15 bg-brand-blue-dark lg:hidden"
+          className="border-t border-brand-orange/40 bg-brand-blue-dark lg:hidden"
         >
           <Container className="py-4">
             <nav aria-label="Navigasi Mobile" className="flex flex-col gap-1">
@@ -99,7 +99,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={closeMenu}
-                  className="rounded-xl px-4 py-3 text-[15px] font-medium text-blue-50 transition-colors hover:bg-white/10 hover:text-white"
+                  className="rounded-xl px-4 py-3 text-[15px] font-medium text-blue-50 transition-colors hover:bg-brand-orange/15 hover:text-white"
                 >
                   {item.label}
                 </Link>

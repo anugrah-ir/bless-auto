@@ -27,7 +27,7 @@ export function FaqSection() {
                 subtitle="Temukan jawaban singkat seputar pengecekan awal, durasi pengerjaan, garansi, hingga lokasi bengkel kami di Surakarta."
               />
 
-              <div className="mt-8 rounded-2xl border border-brand-blue/15 bg-brand-blue-tint/55 p-6">
+              <div className="mt-8 rounded-2xl border border-brand-orange/30 border-l-4 border-l-brand-orange bg-brand-orange-tint/70 p-6">
                 <p className="font-display text-base font-bold text-brand-blue">
                   Masih punya pertanyaan seputar mobil Anda?
                 </p>
@@ -40,7 +40,7 @@ export function FaqSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={buttonVariants({
-                    variant: "secondary",
+                    variant: "primary",
                     size: "md",
                     className: "mt-4 w-full sm:w-auto",
                   })}

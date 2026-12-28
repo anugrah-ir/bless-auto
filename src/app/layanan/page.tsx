@@ -15,8 +15,13 @@ export const metadata: Metadata = {
 export default function LayananPage() {
   return (
     <>
-      <section className="border-b border-border-subtle bg-brand-blue-tint/45 py-12 sm:py-16">
-        <Container>
+      <section className="relative overflow-hidden border-b-2 border-brand-orange/40 bg-brand-blue-tint/45 py-12 sm:py-16">
+        <div
+          className="pointer-events-none absolute top-0 right-0 hidden h-28 w-28 bg-brand-orange/90 sm:block"
+          style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+          aria-hidden="true"
+        />
+        <Container className="relative">
           <Breadcrumb
             items={[
               { label: "Beranda", href: "/" },

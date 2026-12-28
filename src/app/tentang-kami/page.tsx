@@ -55,8 +55,13 @@ export default function TentangKamiPage() {
   return (
     <>
       {/* Header */}
-      <section className="border-b border-border-subtle bg-brand-blue-tint/45 py-12 sm:py-16">
-        <Container>
+      <section className="relative overflow-hidden border-b-2 border-brand-orange/40 bg-brand-blue-tint/45 py-12 sm:py-16">
+        <div
+          className="pointer-events-none absolute top-0 right-0 hidden h-28 w-28 bg-brand-orange/90 sm:block"
+          style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+          aria-hidden="true"
+        />
+        <Container className="relative">
           <Breadcrumb
             items={[
               { label: "Beranda", href: "/" },
@@ -81,14 +86,21 @@ export default function TentangKamiPage() {
         <Container>
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border-subtle shadow-lg shadow-brand-blue/8">
-                <Image
-                  src="/images/gallery/undercarriage-inspection.jpg"
-                  alt="Teknisi Bless Auto melakukan inspeksi kaki-kaki bawah mobil di atas lift hidrolik"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
+              <div className="relative">
+                <div
+                  className="pointer-events-none absolute -top-3 -right-3 h-24 w-24 rounded-tr-3xl bg-brand-orange"
+                  style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+                  aria-hidden="true"
                 />
+                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border-subtle shadow-lg shadow-brand-blue/8">
+                  <Image
+                    src="/images/gallery/undercarriage-inspection.jpg"
+                    alt="Teknisi Bless Auto melakukan inspeksi kaki-kaki bawah mobil di atas lift hidrolik"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -136,7 +148,7 @@ export default function TentangKamiPage() {
       </section>
 
       {/* 4 Value Pillars */}
-      <section className="bg-brand-blue py-14 text-white sm:py-20">
+      <section className="border-y-4 border-brand-orange bg-brand-blue py-14 text-white sm:py-20">
         <Container>
           <SectionHeading
             eyebrow="4 Pilar Keunggulan"
@@ -180,9 +192,9 @@ export default function TentangKamiPage() {
               return (
                 <div
                   key={facility.title}
-                  className="rounded-2xl border border-border-subtle bg-surface-muted/60 p-6"
+                  className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange/75 bg-surface-muted/60 p-6"
                 >
-                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-blue-tint text-brand-blue">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <h3 className="mt-4 font-display text-base font-bold text-brand-blue">
@@ -196,7 +208,7 @@ export default function TentangKamiPage() {
             })}
           </div>
 
-          <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-2xl border border-border-subtle bg-brand-blue-tint/50 p-6 sm:flex-row sm:items-center sm:p-8">
+          <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-2xl border border-brand-orange/30 border-l-4 border-l-brand-orange bg-brand-orange-tint/65 p-6 sm:flex-row sm:items-center sm:p-8">
             <div>
               <h2 className="font-display text-xl font-bold text-brand-blue sm:text-2xl">
                 Siap mengecek kondisi kaki-kaki mobil Anda?

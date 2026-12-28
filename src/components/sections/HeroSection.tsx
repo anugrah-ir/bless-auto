@@ -21,6 +21,10 @@ export function HeroSection() {
         aria-hidden="true"
       />
       <div
+        className="pointer-events-none absolute -bottom-24 right-12 h-[380px] w-[380px] rounded-full bg-brand-orange-tint/90 blur-3xl"
+        aria-hidden="true"
+      />
+      <div
         className="pointer-events-none absolute -bottom-16 -left-16 hidden opacity-[0.035] select-none lg:block"
         aria-hidden="true"
       >
@@ -37,7 +41,7 @@ export function HeroSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Copy Column */}
           <div className="lg:col-span-7">
-            <Badge tone="blue" className="py-1.5 text-xs sm:text-[13px]">
+            <Badge tone="orange" className="py-1.5 text-xs sm:text-[13px]">
               <MapPin className="h-3.5 w-3.5 text-brand-orange" aria-hidden="true" />
               Bengkel Spesialis Kaki-Kaki Mobil • Surakarta
             </Badge>
@@ -49,7 +53,7 @@ export function HeroSection() {
               <span className="relative inline-block text-brand-orange">
                 Aman
                 <span
-                  className="mt-1 block h-1.5 w-full rounded-full bg-brand-orange/25"
+                  className="mt-1 block h-1.5 w-full rounded-full bg-brand-orange"
                   aria-hidden="true"
                 />
               </span>
@@ -91,10 +95,12 @@ export function HeroSection() {
                   key={item}
                   className="flex items-center gap-2 text-sm font-medium text-text-secondary"
                 >
-                  <CheckCircle2
-                    className="h-4 w-4 shrink-0 text-brand-orange"
-                    aria-hidden="true"
-                  />
+                  <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange-tint text-brand-orange">
+                    <CheckCircle2
+                      className="h-3.5 w-3.5"
+                      aria-hidden="true"
+                    />
+                  </span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -106,8 +112,13 @@ export function HeroSection() {
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Controlled diagonal orange accent behind frame (DNA from brand reference) */}
               <div
-                className="pointer-events-none absolute -top-3 -right-3 h-28 w-28 rounded-tr-3xl bg-brand-orange/90 sm:-top-4 sm:-right-4"
+                className="pointer-events-none absolute -top-3 -right-3 h-36 w-36 rounded-tr-3xl bg-brand-orange sm:-top-4 sm:-right-4"
                 style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute -bottom-3 -left-3 h-24 w-24 rounded-bl-3xl bg-brand-orange sm:-bottom-4 sm:-left-4"
+                style={{ clipPath: "polygon(0 0, 0 100%, 100% 100%)" }}
                 aria-hidden="true"
               />
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-brand-blue shadow-2xl shadow-brand-blue/15">
@@ -125,7 +136,7 @@ export function HeroSection() {
                 />
 
                 {/* Subtle floating glass badge */}
-                <div className="absolute right-4 bottom-4 left-4 rounded-2xl border border-white/20 bg-brand-blue-dark/75 p-4 backdrop-blur-md sm:right-5 sm:bottom-5 sm:left-5">
+                <div className="absolute right-4 bottom-4 left-4 rounded-2xl border border-white/20 border-l-4 border-l-brand-orange bg-brand-blue-dark/75 p-4 backdrop-blur-md sm:right-5 sm:bottom-5 sm:left-5">
                   <div className="flex items-center gap-3.5">
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-orange text-white shadow-sm">
                       <ShieldCheck className="h-5 w-5" aria-hidden="true" />

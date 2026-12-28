@@ -5,7 +5,7 @@ import { processSteps } from "@/data/content";
 
 export function ProcessSteps() {
   return (
-    <section className="bg-surface-muted py-16 sm:py-20 lg:py-24">
+    <section className="border-y border-brand-orange/15 bg-brand-orange-tint/55 py-16 sm:py-20 lg:py-24">
       <Container>
         <SectionHeading
           eyebrow="Standar Pelayanan"
@@ -17,14 +17,14 @@ export function ProcessSteps() {
         <div className="relative mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
           {/* Connecting hairline on desktop */}
           <div
-            className="pointer-events-none absolute top-11 right-12 left-12 hidden h-px bg-brand-orange/35 lg:block"
+            className="pointer-events-none absolute top-11 right-12 left-12 hidden h-[3px] bg-brand-orange/45 lg:block"
             aria-hidden="true"
           />
 
           {processSteps.map((step, index) => (
             <Reveal key={step.number} delay={index * 0.06} className="relative">
-              <div className="flex h-full flex-col rounded-2xl border border-border-subtle bg-white p-6 shadow-xs">
-                <span className="relative z-10 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange font-display text-sm font-extrabold text-white shadow-sm shadow-brand-orange/25">
+              <div className="flex h-full flex-col rounded-2xl border border-border-subtle border-t-4 border-t-brand-orange bg-white p-6 shadow-xs">
+                <span className="relative z-10 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-orange font-display text-sm font-extrabold text-white shadow-sm shadow-brand-orange/25">
                   {step.number}
                 </span>
                 <h3 className="mt-5 font-display text-lg font-bold leading-snug text-brand-blue">

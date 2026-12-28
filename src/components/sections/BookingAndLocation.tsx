@@ -31,7 +31,7 @@ const serviceSelectOptions = [
 ];
 
 const inputBaseClass =
-  "mt-1.5 block w-full rounded-xl border bg-white px-4 py-3 text-[15px] text-text-primary placeholder:text-text-muted/70 transition-colors focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/15";
+  "mt-1.5 block w-full rounded-xl border bg-white px-4 py-3 text-[15px] text-text-primary placeholder:text-text-muted/70 transition-colors focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange/20";
 
 export function BookingAndLocation() {
   const [values, setValues] = useState<BookingFormValues>({
@@ -90,7 +90,7 @@ export function BookingAndLocation() {
         <div className="mt-10 grid grid-cols-1 gap-8 lg:mt-12 lg:grid-cols-12">
           {/* Booking Form */}
           <div className="lg:col-span-6">
-            <div className="h-full rounded-2xl border border-border-subtle bg-white p-6 shadow-sm sm:p-8">
+            <div className="h-full rounded-2xl border border-border-subtle border-t-4 border-t-brand-orange bg-white p-6 shadow-sm sm:p-8">
               <h3 className="font-display text-xl font-bold text-brand-blue">
                 Form Booking Jadwal via WhatsApp
               </h3>
@@ -336,10 +336,10 @@ export function BookingAndLocation() {
                 />
               </div>
 
-              <div className="flex flex-1 flex-col justify-between rounded-2xl border border-border-subtle bg-white p-6 shadow-sm">
+              <div className="flex flex-1 flex-col justify-between rounded-2xl border border-border-subtle border-t-4 border-t-brand-blue bg-white p-6 shadow-sm">
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange text-white">
                       <MapPin className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>
@@ -353,7 +353,7 @@ export function BookingAndLocation() {
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-blue-tint text-brand-blue">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
                       <Clock className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>
@@ -372,7 +372,7 @@ export function BookingAndLocation() {
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-blue-tint text-brand-blue">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
                       <Phone className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>

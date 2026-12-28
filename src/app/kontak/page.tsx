@@ -15,8 +15,13 @@ export const metadata: Metadata = {
 export default function KontakPage() {
   return (
     <>
-      <section className="border-b border-border-subtle bg-brand-blue-tint/45 py-12 sm:py-16">
-        <Container>
+      <section className="relative overflow-hidden border-b-2 border-brand-orange/40 bg-brand-blue-tint/45 py-12 sm:py-16">
+        <div
+          className="pointer-events-none absolute top-0 right-0 hidden h-28 w-28 bg-brand-orange/90 sm:block"
+          style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%)" }}
+          aria-hidden="true"
+        />
+        <Container className="relative">
           <Breadcrumb
             items={[
               { label: "Beranda", href: "/" },
@@ -34,8 +39,8 @@ export default function KontakPage() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
-            <div className="rounded-2xl border border-border-subtle bg-white p-5 shadow-xs">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
+            <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange text-white">
                 <MapPin className="h-5 w-5" aria-hidden="true" />
               </span>
               <h2 className="mt-3.5 font-display text-sm font-bold uppercase tracking-wider text-text-muted">
@@ -46,8 +51,8 @@ export default function KontakPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-border-subtle bg-white p-5 shadow-xs">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-blue-tint text-brand-blue">
+            <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
                 <MessageCircle className="h-5 w-5" aria-hidden="true" />
               </span>
               <h2 className="mt-3.5 font-display text-sm font-bold uppercase tracking-wider text-text-muted">
@@ -66,8 +71,8 @@ export default function KontakPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-border-subtle bg-white p-5 shadow-xs">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-blue-tint text-brand-blue">
+            <div className="rounded-2xl border border-border-subtle border-t-[3px] border-t-brand-orange bg-white p-5 shadow-xs">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-orange-tint text-brand-orange">
                 <Clock className="h-5 w-5" aria-hidden="true" />
               </span>
               <h2 className="mt-3.5 font-display text-sm font-bold uppercase tracking-wider text-text-muted">

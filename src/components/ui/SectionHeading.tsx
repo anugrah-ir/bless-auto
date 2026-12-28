@@ -30,17 +30,17 @@ export function SectionHeading({
       <p
         className={cn(
           "inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.14em]",
-          inverted ? "text-amber-300" : "text-brand-orange-text"
+          inverted ? "text-brand-orange" : "text-brand-orange-text"
         )}
       >
         <span
-          className="h-[3px] w-8 rounded-full bg-brand-orange"
+          className="h-1 w-10 rounded-full bg-brand-orange"
           aria-hidden="true"
         />
         <span>{eyebrow}</span>
         {isCentered && (
           <span
-            className="h-[3px] w-8 rounded-full bg-brand-orange"
+            className="h-1 w-10 rounded-full bg-brand-orange"
             aria-hidden="true"
           />
         )}

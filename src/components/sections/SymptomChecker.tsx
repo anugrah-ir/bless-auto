@@ -57,7 +57,7 @@ export function SymptomChecker() {
                   className={cn(
                     "group flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border px-4 py-3.5 text-left transition-all duration-200 sm:px-5 sm:py-4",
                     isActive
-                      ? "border-brand-blue bg-brand-blue text-white shadow-md shadow-brand-blue/15"
+                      ? "border-brand-orange bg-brand-blue text-white shadow-md shadow-brand-blue/15 ring-2 ring-brand-orange/25"
                       : "border-border-subtle bg-white text-text-primary hover:border-brand-orange/60 hover:bg-brand-orange-tint/40"
                   )}
                 >
@@ -67,7 +67,7 @@ export function SymptomChecker() {
                         "flex h-8 w-8 shrink-0 items-center justify-center rounded-lg font-display text-xs font-bold",
                         isActive
                           ? "bg-brand-orange text-white"
-                          : "bg-brand-blue-tint text-brand-blue group-hover:bg-brand-orange-tint group-hover:text-brand-orange-text"
+                          : "bg-brand-orange-tint text-brand-orange-text group-hover:bg-brand-orange group-hover:text-white"
                       )}
                     >
                       0{index + 1}
@@ -80,7 +80,7 @@ export function SymptomChecker() {
                     className={cn(
                       "h-4 w-4 shrink-0 transition-transform duration-200",
                       isActive
-                        ? "translate-x-0.5 text-amber-300"
+                        ? "translate-x-0.5 text-brand-orange"
                         : "text-text-muted group-hover:translate-x-0.5 group-hover:text-brand-orange"
                     )}
                     aria-hidden="true"
@@ -92,9 +92,9 @@ export function SymptomChecker() {
 
           {/* Active diagnosis panel */}
           <div className="lg:col-span-7">
-            <div className="flex h-full flex-col justify-between rounded-2xl border border-border-subtle bg-white p-6 shadow-sm sm:p-8">
+            <div className="flex h-full flex-col justify-between rounded-2xl border border-border-subtle border-t-4 border-t-brand-orange bg-white p-6 shadow-sm sm:p-8">
               <div>
-                <div className="inline-flex items-center gap-2 rounded-full bg-brand-orange-tint px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-orange-text">
+                <div className="inline-flex items-center gap-2 rounded-full bg-brand-orange px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-white shadow-xs">
                   <AlertCircle className="h-3.5 w-3.5" aria-hidden="true" />
                   Hasil Diagnosa Awal
                 </div>
@@ -107,7 +107,7 @@ export function SymptomChecker() {
                   {activeSymptom.description}
                 </p>
 
-                <div className="mt-6">
+                <div className="mt-6 rounded-xl border border-brand-orange/20 bg-brand-orange-tint/60 p-4 sm:p-5">
                   <p className="font-display text-xs font-bold uppercase tracking-[0.12em] text-text-muted">
                     Kemungkinan Penyebab
                   </p>
